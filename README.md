@@ -9,12 +9,20 @@ harmonics
 ## Install
 
 ```bash
-cargo install --path .
+curl -fsSL https://raw.githubusercontent.com/MartinEliasQ/harmonics/main/install.sh | sh
+```
+
+Or with Cargo:
+
+```bash
+cargo install harmonics
 ```
 
 Or build from source:
 
 ```bash
+git clone https://github.com/MartinEliasQ/harmonics.git
+cd harmonics
 cargo build --release
 ./target/release/harmonics
 ```
