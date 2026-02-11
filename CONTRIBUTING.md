@@ -1,4 +1,4 @@
-# Contributing to Harmonic
+# Contributing to Harmonics
 
 Adding a new scene requires **2 files touched**: your scene file and one line in `mod.rs`.
 

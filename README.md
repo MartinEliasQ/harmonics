@@ -1,9 +1,9 @@
-# Harmonic
+# Harmonics
 
 Terminal visualizations for ambient backgrounds. Renders mathematical and generative art using braille characters, block elements, or ASCII with palette-based coloring.
 
 ```
-harmonic
+harmonics
 ```
 
 ## Install
@@ -16,22 +16,22 @@ Or build from source:
 
 ```bash
 cargo build --release
-./target/release/harmonic
+./target/release/harmonics
 ```
 
 ## Usage
 
 ```bash
-harmonic                          # cycle through all scenes
-harmonic -s waves                 # run a specific scene
-harmonic -s casita -c ember       # scene + palette
-harmonic --list                   # list scenes, palettes, overlays
-harmonic --poems                  # enable poem subtitles
-harmonic --focus 25               # 25-minute focus timer
-harmonic --circadian              # palette follows time of day
-harmonic -c ocean -b 80 -f 20    # ocean palette, 80% brightness, 20fps
-harmonic --ascii                  # ASCII-only mode (no braille)
-harmonic -r -d 60 -t dissolve    # random order, 60s per scene, dissolve transition
+harmonics                          # cycle through all scenes
+harmonics -s waves                 # run a specific scene
+harmonics -s casita -c ember       # scene + palette
+harmonics --list                   # list scenes, palettes, overlays
+harmonics --poems                  # enable poem subtitles
+harmonics --focus 25               # 25-minute focus timer
+harmonics --circadian              # palette follows time of day
+harmonics -c ocean -b 80 -f 20    # ocean palette, 80% brightness, 20fps
+harmonics --ascii                  # ASCII-only mode (no braille)
+harmonics -r -d 60 -t dissolve    # random order, 60s per scene, dissolve transition
 ```
 
 ## Scenes

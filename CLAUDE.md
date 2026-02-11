@@ -1,4 +1,4 @@
-# Harmonic
+# Harmonics
 
 Terminal visualizations for ambient backgrounds. Renders mathematical and generative art using braille characters, block elements, or ASCII with palette-based coloring.
 
