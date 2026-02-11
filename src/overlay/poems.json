@@ -1,0 +1,69 @@
+{
+  "stanzas": [
+    ["El río no pregunta", "a dónde lleva el agua", "simplemente fluye"],
+    ["Cada piedra fue montaña", "cada montaña fue mar", "cada mar fue silencio"],
+    ["No busques la respuesta", "ella te encontrará", "cuando dejes de correr"],
+    ["La luna no se apura", "y sin embargo llega", "a todas partes"],
+    ["Entre el ser y la nada", "hay un jardín secreto", "donde crecen los sueños"],
+    ["El viento no tiene casa", "pero conoce todas", "las ventanas del mundo"],
+    ["Lo que el fuego consume", "la ceniza recuerda", "en su quieto lenguaje"],
+    ["Camino sin destino", "porque el camino mismo", "es la llegada"],
+    ["Las estrellas escriben", "cartas que nadie lee", "pero todos sienten"],
+    ["El tiempo es un río", "que fluye hacia adentro", "cuando cierras los ojos"],
+    ["Hay flores que nacen", "en la grieta del muro", "sin pedir permiso"],
+    ["La sombra no existe", "sin algo que la cree", "ni luz que la nombre"]
+  ],
+  "pools": {
+    "openings": [
+      "El silencio sabe",
+      "La noche recuerda",
+      "El agua conoce",
+      "La tierra guarda",
+      "El cielo esconde",
+      "La raíz sostiene",
+      "El eco repite",
+      "La brisa transporta",
+      "El tiempo deshace",
+      "La semilla contiene",
+      "El espejo devuelve",
+      "La marea trae",
+      "El bosque protege",
+      "La niebla transforma",
+      "El alba promete"
+    ],
+    "middles": [
+      "lo que las palabras callan",
+      "caminos sin retorno",
+      "la forma del olvido",
+      "el peso de lo leve",
+      "historias que no fueron",
+      "silencios que iluminan",
+      "la música del polvo",
+      "los mapas del deseo",
+      "la huella de lo ausente",
+      "el color de lo invisible",
+      "secretos de la piedra",
+      "la danza de lo inmóvil",
+      "el nombre de lo eterno",
+      "la sombra de un recuerdo",
+      "la luz que nadie enciende"
+    ],
+    "closings": [
+      "y en eso hay un mundo",
+      "como la luz primera",
+      "donde todo empieza",
+      "sin pedir permiso",
+      "antes de la palabra",
+      "después del silencio",
+      "como quien respira",
+      "en el filo del alba",
+      "con manos de arena",
+      "bajo cielos antiguos",
+      "donde el tiempo descansa",
+      "como lluvia en el mar",
+      "en la quietud del fuego",
+      "con la calma del río",
+      "donde nada se pierde"
+    ]
+  }
+}

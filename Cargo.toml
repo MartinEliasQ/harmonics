@@ -1,0 +1,23 @@
+[package]
+name = "harmonics"
+version = "0.1.0"
+edition = "2021"
+description = "Terminal mathematical visualizations for ambient backgrounds"
+license = "MIT"
+repository = "https://github.com/martineliasq/harmonics"
+keywords = ["terminal", "visualization", "art", "braille", "tui"]
+categories = ["command-line-utilities", "visualization"]
+readme = "README.md"
+
+[dependencies]
+crossterm = "0.28"
+noise = "0.9"
+clap = { version = "4.5", features = ["derive"] }
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+inventory = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = true
